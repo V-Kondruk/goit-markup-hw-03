@@ -4,6 +4,7 @@
   font-size: 18px;
   letter-spacing: 0.03em;
   line-height: 1.33;
+  margin-right: 76px;
 }
 
 .logo .accent {
@@ -34,4 +35,23 @@
 .address-link:hover,
 .address-link:focus {
   color: #404bbf;
+}
+
+.header .container {
+  display: flex;
+  padding: 24px 15px;
+}
+
+.header {
+  border-bottom: 1px solid #e7e9fc;
+}
+.nav-list {
+  display: flex;
+  gap: 40px;
+  margin-right: 340px;
+}
+
+.address-list {
+  display: flex;
+  gap: 40px;
 }
