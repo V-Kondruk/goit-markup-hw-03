@@ -18,3 +18,7 @@
   display: flex;
   gap: 24px;
 }
+
+.features-list-item {
+  max-width: 264px;
+}
